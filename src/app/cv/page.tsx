@@ -330,6 +330,62 @@ export default function CVPage() {
             </div>
           </section>
 
+          {/* Selected Open Source Projects */}
+          <section className="mb-6">
+            <h2 className="text-base sm:text-lg font-bold text-[#0f766e] border-b-2 border-[#0d9488] pb-1 mb-3">
+              Selected Open Source Projects
+            </h2>
+            <div className="space-y-2.5">
+              <div>
+                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between">
+                  <h3 className="text-xs sm:text-sm font-bold text-[#374151]">
+                    DiskLens <span className="font-normal text-[#0d9488]">• .NET 10, WinUI 3, Win2D (v1.0.0, MIT)</span>
+                  </h3>
+                  <span className="text-[11px] text-gray-500">github.com/rafaelchampion/disklens</span>
+                </div>
+                <p className="text-xs text-[#374151]">
+                  GPU-accelerated treemap disk analyzer with MFT/Win32 scanning, 8 semantic categories, and safety-tier protection for critical Windows folders.
+                </p>
+              </div>
+
+              <div>
+                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between">
+                  <h3 className="text-xs sm:text-sm font-bold text-[#374151]">
+                    Winget-Manager <span className="font-normal text-[#0d9488]">• .NET 10, WinUI 3, Clean Architecture (v1.0.0, MIT)</span>
+                  </h3>
+                  <span className="text-[11px] text-gray-500">github.com/rafaelchampion/Winget-Manager</span>
+                </div>
+                <p className="text-xs text-[#374151]">
+                  Windows Package Manager GUI with bulk updates, plain-language error diagnosis, and a token-authenticated least-privilege Named Pipe elevation helper.
+                </p>
+              </div>
+
+              <div>
+                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between">
+                  <h3 className="text-xs sm:text-sm font-bold text-[#374151]">
+                    Omnidas <span className="font-normal text-[#0d9488]">• .NET 10, WinUI 3, Magick.NET, FFmpeg (v1.0.0, GPL-3.0)</span>
+                  </h3>
+                  <span className="text-[11px] text-gray-500">github.com/rafaelchampion/omnidas</span>
+                </div>
+                <p className="text-xs text-[#374151]">
+                  Offline Windows 11 media and image converter featuring curated presets, transparent Pros &amp; Cons trade-off scoring, Explorer integration, and batch CLI.
+                </p>
+              </div>
+
+              <div>
+                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between">
+                  <h3 className="text-xs sm:text-sm font-bold text-[#374151]">
+                    Utilbox <span className="font-normal text-[#0d9488]">• C#, .NET Standard, NuGet (MIT)</span>
+                  </h3>
+                  <span className="text-[11px] text-gray-500">github.com/rafaelchampion/Utilbox</span>
+                </div>
+                <p className="text-xs text-[#374151]">
+                  Modular .NET utility packages for railway-oriented Result patterns, dates, enums, string normalization, and pagination.
+                </p>
+              </div>
+            </div>
+          </section>
+
           {/* Education */}
           <section>
             <h2 className="text-base sm:text-lg font-bold text-[#0f766e] border-b-2 border-[#0d9488] pb-1 mb-3">

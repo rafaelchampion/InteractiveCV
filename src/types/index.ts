@@ -47,3 +47,26 @@ export interface PhilosophyItem {
   contentKeys: string[];
   featured?: boolean;
 }
+
+export interface ProjectSecondaryLink {
+  url: string;
+  labelKey: string;
+  icon: 'nuget' | 'download';
+}
+
+export interface ProjectItem {
+  id: string;
+  title: string;
+  badgeVersion?: string;
+  licenseKey: string;
+  stackTags: string[];
+  descriptionKey: string;
+  bannerSrc: string;
+  bannerAlt: string;
+  bannerFit: 'cover' | 'contain';
+  logoSrc: string;
+  logoAlt: string;
+  githubUrl: string;
+  secondaryLink?: ProjectSecondaryLink;
+  installCommand?: string;
+}
