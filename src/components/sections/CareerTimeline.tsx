@@ -38,7 +38,7 @@ export const CareerTimeline: React.FC = () => {
             <TimelineItem key={job.id} isLast={isLast}>
               <Card variant="default">
                 {/* Header Row: Title and Date Badge */}
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                   <Heading level={3} className="text-base sm:text-lg">
                     {t(job.titleKey as any)}
                   </Heading>

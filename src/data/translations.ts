@@ -228,7 +228,7 @@ export const translations = {
 
     role_1: "Engenheiro da Computação",
     role_2: "Engenheiro de Software Full Stack",
-    role_3: "Especialista .NET & Arquitetura",
+    role_3: "Desenvolvimento .NET & Arquitetura",
 
     nav_about: "Sobre",
     nav_skills: "Habilidades",

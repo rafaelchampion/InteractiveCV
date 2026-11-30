@@ -15,7 +15,7 @@ export const Section: React.FC<SectionProps> = ({
   return (
     <section
       id={id}
-      className={`py-12 sm:py-16 scroll-mt-24 ${className}`}
+      className={`py-6 sm:py-8 scroll-mt-24 ${className}`}
       {...props}
     >
       {children}

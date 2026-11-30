@@ -2,7 +2,6 @@
 
 import React from 'react';
 import { Navbar } from '@/components/layout/Navbar';
-import { Hero } from '@/components/sections/Hero';
 import { About } from '@/components/sections/About';
 import { SkillsMatrix } from '@/components/sections/SkillsMatrix';
 import { CareerTimeline } from '@/components/sections/CareerTimeline';
@@ -19,8 +18,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main className="max-w-4xl mx-auto px-4 sm:px-6">
-        <Hero />
+      <main className="max-w-5xl mx-auto px-4 sm:px-6 mt-20">
         <About />
         <SkillsMatrix />
         <CareerTimeline />

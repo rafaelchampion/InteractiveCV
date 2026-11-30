@@ -27,7 +27,7 @@ export const Philosophy: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {/* Featured Card: AI as Force Multiplier */}
         <Card
-          variant="default"
+          variant="borderless"
           gradient
           className="md:col-span-2 p-6 sm:p-8 group"
         >
@@ -44,7 +44,7 @@ export const Philosophy: React.FC = () => {
         </Card>
 
         {/* Technology & Craftsmanship */}
-        <Card variant="default" gradient className="p-6">
+        <Card variant="borderless" className="p-6">
           <Heading level={4} className="flex items-center gap-2 mb-2 text-sm sm:text-base">
             <FaMicrochip className="text-accent-primary shrink-0" />
             <span>{t('interests_tech_title')}</span>
@@ -55,7 +55,7 @@ export const Philosophy: React.FC = () => {
         </Card>
 
         {/* Scientific Rigor */}
-        <Card variant="default" gradient className="p-6">
+        <Card variant="borderless" className="p-6">
           <Heading level={4} className="flex items-center gap-2 mb-2 text-sm sm:text-base">
             <FaAtom className="text-accent-primary shrink-0" />
             <span>{t('interests_science_title')}</span>
@@ -66,7 +66,7 @@ export const Philosophy: React.FC = () => {
         </Card>
 
         {/* Transparent Communication */}
-        <Card variant="default" gradient className="p-6">
+        <Card variant="borderless" className="p-6">
           <Heading level={4} className="flex items-center gap-2 mb-2 text-sm sm:text-base">
             <FaComments className="text-accent-primary shrink-0" />
             <span>{t('interests_communication_title')}</span>
@@ -77,7 +77,7 @@ export const Philosophy: React.FC = () => {
         </Card>
 
         {/* Collaborative Leadership */}
-        <Card variant="default" gradient className="p-6">
+        <Card variant="borderless" className="p-6">
           <Heading level={4} className="flex items-center gap-2 mb-2 text-sm sm:text-base">
             <FaPeopleGroup className="text-accent-primary shrink-0" />
             <span>{t('interests_teamwork_title')}</span>

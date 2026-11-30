@@ -28,7 +28,7 @@ export const Education: React.FC = () => {
           return (
             <TimelineItem key={deg.id} isLast={isLast}>
               <Card variant="default">
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                   <Heading level={3} className="text-base sm:text-lg">
                     {t(deg.degreeKey as any)}
                   </Heading>

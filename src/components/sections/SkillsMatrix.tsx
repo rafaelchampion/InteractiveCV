@@ -210,11 +210,10 @@ export const SkillsMatrix: React.FC = () => {
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`text-xs font-medium px-4 py-1.5 rounded-full transition-all ${
-                activeTab === tab.id
-                  ? 'bg-accent-primary text-white shadow-sm shadow-accent-glow font-semibold'
-                  : 'bg-bg-surface/60 text-text-secondary hover:text-text-primary hover:bg-bg-surface border border-subtle'
-              }`}
+              className={`text-sm font-medium px-4 py-1.5 rounded-full transition-all ${activeTab === tab.id
+                ? 'bg-accent-primary text-white shadow-sm shadow-accent-glow font-semibold'
+                : 'bg-bg-surface/60 text-text-secondary hover:text-text-primary hover:bg-bg-surface border border-subtle'
+                }`}
             >
               {t(tab.labelKey)}
             </button>
@@ -234,7 +233,7 @@ export const SkillsMatrix: React.FC = () => {
         {filteredGroups.map((group, idx) => (
           <Card
             key={`${group.titleKey}-${idx}`}
-            variant="default"
+            variant="borderless"
             className="p-5 sm:p-6"
           >
             <h3 className="font-heading font-semibold text-xs sm:text-sm text-text-secondary uppercase tracking-wider flex items-center gap-2 mb-3.5">
@@ -242,14 +241,14 @@ export const SkillsMatrix: React.FC = () => {
               <span>{t(group.titleKey)}</span>
             </h3>
 
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-4">
               {group.skills.map((skill) => {
                 const displayName = skill.translateKey ? t(skill.translateKey as any) : skill.name;
                 const icon = getSkillIcon(skill.icon);
                 return (
                   <span
                     key={skill.name}
-                    className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-medium bg-bg-surface border border-subtle text-text-primary hover:border-focus hover:text-accent-primary hover:shadow-sm transition-all cursor-default"
+                    className="inline-flex items-center gap-2 px-4 py-1.5 rounded-xl text-sm font-medium bg-bg-surface border border-subtle text-text-primary hover:border-focus hover:text-accent-primary hover:shadow-sm transition-all cursor-default"
                   >
                     {icon}
                     <span>{displayName}</span>
